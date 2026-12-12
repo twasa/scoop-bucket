@@ -1,12 +1,12 @@
 {
-    "version": "0.12.0",
+    "version": "0.12.1",
     "description": "Cross-platform high-performance file manager built with Rust and Tauri 2.x",
     "homepage": "https://github.com/twasa/rust_file_manager",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/twasa/rust_file_manager/releases/download/v0.12.0/Rust.File.Manager_0.12.0_win_x64_portable.zip",
-            "hash": "bd88ed84a647a2440531bb50482b171cfd2133af1b27f09923587744693ee1e2"
+            "url": "https://github.com/twasa/rust_file_manager/releases/download/v0.12.1/Rust.File.Manager_0.12.1_win_x64_portable.zip",
+            "hash": "f17416d2ea3bd269f735e3ad8e4a87cfe721356a682c7318f568dfe3e25f6f84"
         }
     },
     "bin": [
